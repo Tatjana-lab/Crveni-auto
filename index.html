@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="UTF-8">
+  <title>Crveni auto – slikovnica</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      margin: 0;
+      padding: 20px;
+      background: #f3f3f7;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    #pageIndicator {
+      text-align: center;
+      margin-bottom: 10px;
+      font-size: 14px;
+      color: #555;
+    }
+
+    #pageContainer {
+      max-width: 900px;
+      margin: 0 auto 20px auto;
+      background: #ffffff;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      padding: 16px;
+      box-sizing: border-box;
+    }
+
+    .page {
+      display: none; /* samo aktivna se prikazuje */
+    }
+
+    .page.active {
+      display: block;
+    }
+
+    .page-title {
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .page-image {
+      text-align: center;
+      margin-bottom: 12px;
+    }
+
+    .page-image img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 6px;
+      border: 1px solid #ddd;
+    }
+
+    .page-text {
+      font-size: 16px;
+      line-height: 1.5;
+      white-space: pre-line;
+    }
+
+    #navButtons {
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    #navButtons button {
+      border: none;
+      border-radius: 20px;
+      padding: 8px 14px;
+      font-size: 14px;
+      cursor: pointer;
+      background: #4a6cf7;
+      color: #fff;
+      margin: 0 5px;
+      transition: background 0.15s ease, opacity 0.15s ease;
+    }
+
+    #navButtons button[disabled] {
+      opacity: 0.4;
+      cursor: default;
+      background: #9aa5ff;
+    }
+
+    #navButtons button:hover:not([disabled]) {
+      background: #3c5ae0;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Crveni auto – slikovnica</h1>
+<div id="pageIndicator">Stranica 1 / 13</div>
+
+<div id="pageContainer">
+
+  <!-- STRANICA 1 -->
+  <div class="page active" data-page="1">
+    <div class="page-title">Jutro u vrtiću</div>
+    <div class="page-image">
+      <img src="img/page01.png" alt="Stranica 1">
+    </div>
+    <div class="page-text">
+Sunce je tek izvirilo iza oblaka kada su djeca počela dolaziti u vrtić. Prva je stigla Mia, s dvije pletenice i crvenim ruksakom na leđima. Za njom je dotrčao Luka, pa Ana, Petar, Iva i Toma. Odgojiteljica Maja dočekala ih je na ulazu s toplim osmijehom i tihim glasom. "Dobro jutro, prijatelji!" rekla je. Soba za igranje bila je prepuna boja – kocke, bojice, knjige i igračke čekali su na svakoga. Sve je mirisalo na novi dan.
+    </div>
+  </div>
+
+  <!-- STRANICA 2 -->
+  <div class="page" data-page="2">
+    <div class="page-title">Vesela igra</div>
+    <div class="page-image">
+      <img src="img/page02.png" alt="Stranica 2">
+    </div>
+    <div class="page-text">
+Djeca su se brzo raštrkala po sobi. Ana i Iva gradile su visoku kulu od kocki i glasno se natjecale čija je strana viša. Petar i Toma sjedili su za stolom i crtali zmajeve s pet glava i ogromnim krilima. Maja je tiho hodala po sobi i osmjehivala se, povremeno zavirujući u crteže i pohvalivši svaki. Soba je bila ispunjena smijehom, šaptanjem i blagim lupanjem kocki jedne o drugu. Sve je izgledalo lijepo i mirno.
+    </div>
+  </div>
+
+  <!-- STRANICA 3 -->
+  <div class="page" data-page="3">
+    <div class="page-title">Crveni auto</div>
+    <div class="page-image">
+      <img src="img/page03.png" alt="Stranica 3">
+    </div>
+    <div class="page-text">
+U kutku s igračkama stajao je crveni auto – sjajan, s gumenim kotačima i malim upravljačem na vrhu. Mia ga je ugledala čim je ušla, ali najprije se igrala s lutkama. Sada ga je napokon uzela u ruke i počela ga voziti po podu, ispuštajući glasove motora. "Vrrrm, vrrrm!" smiješila se ona. No, baš u tom trenutku, Luka je i sam primijetio auto. Prišao je i stao ispred Mie, s rukama u bokovima. "Ja sam htio taj auto!" rekao je glasno.
+    </div>
+  </div>
+
+  <!-- STRANICA 4 -->
+  <div class="page" data-page="4">
+    <div class="page-title">Svađa</div>
+    <div class="page-image">
+      <img src="img/page04.png" alt="Stranica 4">
+    </div>
+    <div class="page-text">
+"Ali ja sam ga uzela prva!" uzviknula je Mia i čvršće stisnula auto u rukama. Luka je posegnuo i povukao auto prema sebi. Mia ga nije pustila. Stajali su jedan nasuprot drugoga, oba crvena u licu, svaki čvrsto držeći jednu stranu auta. "Daj mi!" vikao je Luka. "Neću!" odgovarala je Mia. Lukin glas zadrhti od ljutnje. Mia je osjetila čvrsti grč u trbuhu – bila je ljuta, ali i malo uplašena. Ana i Iva prestale su graditi kulu i šutke gledale prema njima.
+    </div>
+  </div>
+
+  <!-- STRANICA 5 -->
+  <div class="page" data-page="5">
+    <div class="page-title">Maja primjećuje</div>
+    <div class="page-image">
+      <img src="img/page05.png" alt="Stranica 5">
+    </div>
+    <div class="page-text">
+Cijela soba kao da je nakratko zašutjela. Petar je odložio bojice. Toma je prestao crtati. Svi su gledali Miu i Luku. Odgojiteljica Maja mirno je ustala, polako prišla i tiho kleknula pored njih, spustivši se na njihovu razinu. Nije vikala. Nije zurila strogo. Samo ih je pogledala blago i rekla mirnim glasom: "Vidim da se nešto dogodilo. Možete li mi reći što se zbiva?"
+    </div>
+  </div>
+
+  <!-- STRANICA 6 -->
+  <div class="page" data-page="6">
+    <div class="page-title">Kako se osjećaš?</div>
+    <div class="page-image">
+      <img src="img/page06.png" alt="Stranica 6">
+    </div>
+    <div class="page-text">
+Mia i Luka su šutjeli. Mia je grizla usnu i gledala u pod. Luka je stisnuo šake, ali polako ih je počeo otpuštati. Maja je strpljivo čekala, bez žurbe. Zatim se blago okrenula prema Mii i tiho upitala: "Mia, kako se ti sada osjećaš?" Mia je duboko udahnula. "Ljuta sam," rekla je tiho. "I malo tužna." Maja je polako klimnula glavom. "Hvala ti što si mi to rekla, Mia. Jako je važno znati što osjećamo iznutra."
+    </div>
+  </div>
+
+  <!-- STRANICA 7 -->
+  <div class="page" data-page="7">
+    <div class="page-title">Kako se tvoj prijatelj osjeća?</div>
+    <div class="page-image">
+      <img src="img/page07.png" alt="Stranica 7">
+    </div>
+    <div class="page-text">
+Maja se zatim okrenula prema Luki. "Luka, a kako se ti osjećaš?" Luka je progutao knedlu u grlu. "Ljut sam. I... tužan," šapnuo je na kraju. "I ja sam htio voziti auto." Maja je kimala. Zatim je pogledala oboje i tiho upitala: "Mia, što misliš – kako se Luka sada osjeća iznutra?" Mia je polako podigla pogled prema Luki. Vidjela je da su mu oči sjajne i vlažne. "Mislim... možda je i on tužan," rekla je polako i malo tiše nego inače.
+    </div>
+  </div>
+
+  <!-- STRANICA 8 -->
+  <div class="page" data-page="8">
+    <div class="page-title">Kako možemo riješiti problem?</div>
+    <div class="page-image">
+      <img src="img/page08.png" alt="Stranica 8">
+    </div>
+    <div class="page-text">
+"Sjajno si ga slušala, Mia," rekla je Maja toplo. "A sada, prijatelji – kako mislite da možemo riješiti ovaj problem?" Nastala je kratka tišina. Iz pozadine je Petar tiho šapnuo: "Mogli bi se izmjenjivati!" Maja se nasmiješila, ali je čekala da Mia i Luka sami dođu do odgovora. Luka je spustio pogled na crveni auto koji su još uvijek oboje držali. "Mogla bi ti voziti malo, pa onda ja," rekao je tišim glasom. Mia je trepnula. "A koliko dugo?" upitala je. "Pet minuta. Pa onda ja," predložio je Luka.
+    </div>
+  </div>
+
+  <!-- STRANICA 9 -->
+  <div class="page" data-page="9">
+    <div class="page-title">Dogovor</div>
+    <div class="page-image">
+      <img src="img/page09.png" alt="Stranica 9">
+    </div>
+    <div class="page-text">
+Mia je razmislila trenutak. Grč u trbuhu polako je nestajao. "Dobro," rekla je. "Ja ću voziti malo, a onda ti dam." Luka je klimnuo. Nije bio sretan što mora čekati – ali nešto u njemu je znalo da je to u redu. Maja je oboma pružila ruku, a oni su je uhvatili. "Ponosna sam na vas dvoje," rekla je tiho. "Riješili ste problem riječima. To je nešto što ne zna svaki odrasli čovjek."
+    </div>
+  </div>
+
+  <!-- STRANICA 10 -->
+  <div class="page" data-page="10">
+    <div class="page-title">Miin red</div>
+    <div class="page-image">
+      <img src="img/page10.png" alt="Stranica 10">
+    </div>
+    <div class="page-text">
+Mia je vozila crveni auto po podu – oko stola, pokraj kocki, do prozora i natrag. "Vrrrm, vrrrm!" smijala se ona. Luka je sjedio sa strane i gledao s rukama u krilu. Čekati nije bilo lako. No, Ana mu je prišla i sjedila pored njega. "Dođi graditi kulu s nama dok čekaš!" predložila je. Luka je pogledao kocke, pa Anu, pa kocke opet. "Dobro," rekao je i malo se pomakao prema njima.
+    </div>
+  </div>
+
+  <!-- STRANICA 11 -->
+  <div class="page" data-page="11">
+    <div class="page-title">Lukin red</div>
+    <div class="page-image">
+      <img src="img/page11.png" alt="Stranica 11">
+    </div>
+    <div class="page-text">
+Kada je Maja tiho rekla "Luka, tvoj red!", Mia je bez pogovora pružila auto. Luka ga je uzeo i u trenutku kada su gumeni kotači zaškripali po podu, na njegovu licu rascijepio se široki osmijeh. Vozio ga je po svim kutovima sobe, ispod stola, oko stolice, kraj prozora. Mia ga je promatrala i više nije osjećala grč – osjećala je nešto toplo i lagano, kao da joj je netko s ramena skinuo težak ruksak.
+    </div>
+  </div>
+
+  <!-- STRANICA 12 -->
+  <div class="page" data-page="12">
+    <div class="page-title">Svi zajedno</div>
+    <div class="page-image">
+      <img src="img/page12.png" alt="Stranica 12">
+    </div>
+    <div class="page-text">
+Malo po malo, Mia i Luka počeli su voziti auto zajedno – Luka je gurao, Mia je namještala smjer. Ana i Iva pridružile su im se s kockama i gradili su garažu s visokim zidom. Petar i Toma donijeli su ostale autiće. Cijeli kutak pretvorio se u mali živahni grad s cestama, zgradama i mostovima. Smijeh se vratio u sobu – glasniji i topliji nego ikad.
+    </div>
+  </div>
+
+  <!-- STRANICA 13 -->
+  <div class="page" data-page="13">
+    <div class="page-title">Kraj dana</div>
+    <div class="page-image">
+      <img src="img/page13.png" alt="Stranica 13">
+    </div>
+    <div class="page-text">
+Kada je došlo vrijeme za odlazak kući, Maja je skupila svu djecu u veliki krug na tepihu. "Što ste danas naučili?" upitala je tiho. Mia je odmah podigla ruku. "Da mogu reći kako se osjećam – riječima, a ne vikanjem." Luka je dodao: "I da čekanje nije tako strašno kad znaš da ćeš dobiti red." Ana se nasmijala: "I da je puno zabavnije kad se igramo svi zajedno!" Maja je promatrala njihova lica – sretna, malo umorna, mirna. Ponijela je taj trenutak u srcu cijeli dan, sve do kuće.
+    </div>
+  </div>
+
+</div>
+
+<div id="navButtons">
+  <button id="prevBtn">◀ Prethodna</button>
+  <button id="nextBtn">Sljedeća ▶</button>
+</div>
+
+<script>
+  const pages = document.querySelectorAll('.page');
+  const prevBtn = document.getElementById('prevBtn');
+  const nextBtn = document.getElementById('nextBtn');
+  const pageIndicator = document.getElementById('pageIndicator');
+
+  const totalPages = pages.length;
+  let currentPage = 1;
+
+  function showPage(pageNumber) {
+    if (pageNumber < 1 || pageNumber > totalPages) return;
+    pages.forEach(page => page.classList.remove('active'));
+    const pageToShow = document.querySelector('.page[data-page="' + pageNumber + '"]');
+    if (pageToShow) {
+      pageToShow.classList.add('active');
+      currentPage = pageNumber;
+      updateControls();
+    }
+  }
+
+  function updateControls() {
+    pageIndicator.textContent = 'Stranica ' + currentPage + ' / ' + totalPages;
+    prevBtn.disabled = currentPage === 1;
+    nextBtn.disabled = currentPage === totalPages;
+  }
+
+  prevBtn.addEventListener('click', function () {
+    showPage(currentPage - 1);
+  });
+
+  nextBtn.addEventListener('click', function () {
+    showPage(currentPage + 1);
+  });
+
+  updateControls();
+</script>
+
+</body>
+</html>
